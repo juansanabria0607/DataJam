@@ -29,6 +29,7 @@ Eso **no** significa que más semáforos causen más accidentes. Lo más probabl
 | [`ACCIDENTE.csv`](ACCIDENTE.csv) | Datos Abiertos Bogotá | 904.146 siniestros viales: coordenadas, fecha, gravedad, clase, localidad y vía (`MVINOMBRE`). 234 MB, guardado con Git LFS |
 | [`Red_Semaforica_Bogota.csv`](Red_Semaforica_Bogota.csv) | Datos Abiertos Bogotá | 1.735 semáforos: coordenadas, dirección, localidad, fecha de instalación (desde 1978) y estado de funcionamiento |
 | [`Analisis_Jasp.csv`](Analisis_Jasp.csv) | Elaboración propia | Número de semáforos y de accidentes por localidad, usado para la correlación |
+| Mapa base (servicio web) | [IDECA – UAECD](https://www.ideca.gov.co/recursos/mapas/mapa-de-referencia-para-bogota-dc), licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) | Fondo del mapa de `Mapa Semáforos` (Mapa de Referencia de Bogotá, versión gris); se carga en línea, no se guarda en el repositorio |
 
 Los dos datasets se integran por coordenadas (X, Y) y por localidad.
 
