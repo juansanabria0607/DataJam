@@ -46,12 +46,12 @@ Los dos datasets se integran por coordenadas (X, Y) y por localidad.
 
 ### En Google Colab (recomendado)
 
-1. Descarga el CSV que usa el notebook desde este repositorio: abre el archivo en GitHub y pulsa **Download raw file**.
-   - `Mapa Semáforos` usa `Red_Semaforica_Bogota.csv`.
-   - `TablaZonasConMasAccidentes` usa `ACCIDENTE.csv`.
-2. Abre el notebook con su botón **Open in Colab** (tabla de arriba).
-3. Ejecuta la primera celda y sube el CSV cuando aparezca el botón **Elegir archivos**. `ACCIDENTE.csv` pesa 234 MB, así que la carga puede tardar unos minutos.
-4. Ejecuta el resto de las celdas.
+1. Abre el notebook con su botón **Open in Colab** (tabla de arriba).
+2. Ve a **Entorno de ejecución → Ejecutar todas**.
+
+No hay que descargar ni subir nada: la primera celda de cada notebook descarga el CSV que necesita directamente desde este repositorio (`ACCIDENTE.csv` pesa 234 MB y tarda unos segundos).
+
+`Mapa Semáforos` además guarda el mapa como `semaforos_bogota.html` y lo descarga a tu computador.
 
 ### En tu computador
 
@@ -63,7 +63,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-Las celdas que usan `google.colab` (subir y descargar archivos) solo funcionan en Colab. En local, sáltalas: los CSV ya están en la carpeta.
+En local, salta la primera celda de cada notebook (los CSV ya están en la carpeta). La última celda de `Mapa Semáforos` usa `google.colab` para descargar el mapa y solo funciona en Colab; el archivo `semaforos_bogota.html` igual queda guardado en la carpeta.
 
 ### Correlación en JASP
 
